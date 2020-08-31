@@ -2,7 +2,8 @@
 
 By Zach
 ![I wonder what happened to the image?](https://github.com/zachattack531/FLL-2020/blob/master/VisStudioCode.jpg)
-1. In order to acess the library, you must first download Visual Studio Code. Download it [here](https://code.visualstudio.com/). If you're not on Windows, click on choose your platform, and find what you're using.
+1. In order to acess the library, you must first download Visual Studio Code. Download it [here](https://code.visualstudio.com/). If you're not on Windows, scroll down to the bottom, and find what you're using.
+![I wonder what happened to the image?](https://github.com/zachattack531/FLL-2020/blob/master/VisStudioCode2.jpg)
 2. Click on "save file" on Windows and click "run".
 3. Follow all prompts, and then you should have Visual Studio Code downloaded!
 4. Open it and now we're ready to install the extension that allows you to connect to the EV3 brick. Go to [this link](https://marketplace.visualstudio.com/items?itemName=lego-education.ev3-micropython), and click install. Click "Don't show this window" on the "This extension requires Visual Studio Code", then click on "open link".
