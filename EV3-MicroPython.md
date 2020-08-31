@@ -1,7 +1,7 @@
 ## EV3 Micropython
 
 By Zach
-
+![I wonder what happened to the image?](https://github.com/zachattack531/FLL-2020/blob/master/VisStudioCode.jpg)
 1. In order to acess the library, you must first download Visual Studio Code. Download it [here](https://code.visualstudio.com/). If you're not on Windows, click on choose your platform, and find what you're using.
 2. Click on "save file" on Windows and click "run".
 3. Follow all prompts, and then you should have Visual Studio Code downloaded!
